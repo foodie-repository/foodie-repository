@@ -147,6 +147,18 @@ https://github.com/user-attachments/assets/b181e7bd-d273-4cd6-b6b0-26b564d1008c
 - **역할:** 책 기획·집필, 독자 경험, 실습 코드와 대시보드 설계. AI는 자료 탐색·코드 초안·오류 원인 탐색을 돕고, 독자의 학습 순서·분석 기준·실행 검증·공개 범위는 직접 결정했습니다.
 - **링크:** [책 미리보기 — 좌우로 넘겨 읽기](https://foodie-repository.github.io/real-estate-investment-analysis-with-claude-code/) · [독자용 코드 저장소](https://github.com/foodie-repository/real-estate-investment-analysis-with-claude-code)
 
+### 4. 웹사이트의 움직임을 AI에 설명하도록 돕는 웹 모션 가이드
+
+**[웹 모션 가이드 체험하기 →](https://foodie-repository.github.io/web-keyword-graphic/)** · [사용 안내와 공개 저장소](https://github.com/foodie-repository/web-keyword-graphic)
+
+- **프로젝트명:** `web-keyword-graphic`
+- **목적:** 웹사이트를 처음 만드는 사람이 효과의 이름을 몰라도, 원하는 움직임을 골라 AI 코딩 도구에 설명할 수 있도록 돕습니다.
+- **내용:** 타이핑, 버튼 반응, 스크롤 리빌 같은 효과를 움직이는 예시로 보여 주고, 원하는 효과의 짧은 요청이나 자세한 요청을 복사할 수 있게 구성했습니다.
+- **결과:** 움직이는 카드 24개와 적용 가이드 26개를 제공하며, 로그인이나 설치 없이 브라우저에서 살펴볼 수 있습니다.
+- **역할:** 학습 흐름과 예시·요청문 설계, 웹 가이드 구현과 공개 배포
+
+[![타이핑, 텍스트 스크램블, 분할 텍스트, 숫자 증가의 실제 모션 예시](https://raw.githubusercontent.com/foodie-repository/web-keyword-graphic/main/media/motion-text-grid.gif)](https://foodie-repository.github.io/web-keyword-graphic/#motion-group-1)
+
 ## 주식 데이터 분석·시각화
 
 ### AI와 함께 리서치부터 매일 브리핑까지 연결한 주식 투자 모델
@@ -176,6 +188,7 @@ https://github.com/user-attachments/assets/ea8c96a8-83c8-4516-b25c-3fcb3171313d
 |---|---|
 | **[data-insight-kit](https://github.com/foodie-repository/data-insight-kit)** | 표 데이터를 받아 분석 보고서와 데이터 주입형 대시보드까지 만드는 체크포인트 기반 분석 키트입니다. |
 | **[dashboard-blueprint](https://github.com/foodie-repository/dashboard-blueprint)** | 대시보드 화면·URL·HTML을 재사용 가능한 디자인 시스템으로 전환하고, 새 데이터에 맞는 구성 추천·구현·검증을 연결하는 도구입니다. |
+| **[web-keyword-graphic](https://github.com/foodie-repository/web-keyword-graphic)** | 움직이는 예시를 보고 원하는 웹 효과를 고른 뒤, AI 코딩 도구에 전달할 요청문을 복사하는 한국어 가이드입니다. |
 | **[Nonparametric-Analysis](https://github.com/foodie-repository/Nonparametric-Analysis)** | 17종 비모수 통계 분석을 실행하고, 결과 해석과 시각화까지 연결하는 실무 가이드입니다. |
 | **[real-estate-investment-analysis-with-claude-code](https://github.com/foodie-repository/real-estate-investment-analysis-with-claude-code)** | 『감을 확신으로 바꾸는 AI 부동산 투자』 독자를 위한 수집·분석·대시보드 예제입니다. |
 | **[for-the-first-time-ai-apt](https://github.com/foodie-repository/for-the-first-time-ai-apt)** | 『난생처음 AI × 부동산』 독자를 위한 실습 프롬프트 38개와 AI 맞춤 지침 템플릿입니다. |
