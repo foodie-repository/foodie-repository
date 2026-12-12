@@ -156,6 +156,13 @@ https://github.com/user-attachments/assets/42a9a690-b8c6-4f68-82fa-37f0d268c9a4
 
 <p align="center">
   <a href="https://foodie-repository.github.io/real-estate-investment-analysis-with-claude-code/">
+    <img src="./assets/ai-real-estate-cover-draft.png" alt="감을 확신으로 바꾸는 AI 부동산 투자 표지 시안" width="240" />
+  </a><br />
+  <sub>표지 시안 · 2026년 출간 예정</sub>
+</p>
+
+<p align="center">
+  <a href="https://foodie-repository.github.io/real-estate-investment-analysis-with-claude-code/">
     <img src="https://raw.githubusercontent.com/foodie-repository/real-estate-investment-analysis-with-claude-code/main/assets/screenshots/book-preview-reading-guide-595c0c66.png" alt="감을 확신으로 바꾸는 AI 부동산 투자 책 미리보기: 목차와 두 쪽 본문, 완성할 분석 도구를 보여주는 독서 화면" width="100%" />
   </a><br />
   <sub>이미지를 누르면 전체 목차와 저자 소개, 저자의 말, 이 책에 대하여, 이 책을 읽는 방법을 미리 읽을 수 있습니다.</sub>
