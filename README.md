@@ -24,6 +24,7 @@
 현재는 다음 주제에 집중하고 있습니다.
 
 - **AI 기반 데이터 분석 운영체계** — 질문, 검증, 분석, 시각화, 보고를 하나의 흐름으로 연결합니다.
+- **AI 협업과 지식 관리** — 여러 도구에 흩어진 기록을 연결하고 검토한 경험을 다음 프로젝트에 활용합니다.
 - **의사결정을 돕는 시각화** — 보기 좋은 차트보다 무엇을 판단해야 하는지가 드러나는 화면을 만듭니다.
 - **부동산 데이터 인텔리전스** — 거래·가격·입지 데이터를 재현 가능한 분석 도구로 바꿉니다.
 - **주식 데이터 인텔리전스** — 시장·공시·재무 데이터를 근거 중심의 투자 의사결정 도구로 바꿉니다.
@@ -60,7 +61,20 @@
 - **역할:** 제품·파이프라인 설계, 사용자 확인 단계와 QA 체계 구현, 공개 배포
 - **링크:** [Public 저장소 보기](https://github.com/foodie-repository/data-insight-kit)
 
-### 2. 데이터에서 판단과 콘텐츠까지 연결한 부동산 분석 시스템
+### 2. AI 도구가 바뀌어도 지식이 이어지는 개인 지식 베이스
+
+AI 도구를 옮길 때마다 같은 프로젝트의 맥락을 다시 설명하곤 했습니다. 지금 따라야 할 기준과 지난번에 예외를 둔 이유를 각각 찾을 수 있도록 개인 지식 베이스를 설계하고 구축했습니다.
+
+- **원본과 기록을 연결합니다.** 현재 기준은 프로젝트 원본에서 확인합니다. 당시의 대화는 프로젝트별로 분류하고 SQLite에 변경 이력을 보관해 FTS5로 검색합니다.
+- **반복된 경험을 검토합니다.** AI가 서로 다른 작업에서 찾은 근거를 모아 규칙을 제안합니다. 자동 검증을 거친 뒤 제가 적용 범위를 판단하고 승인한 항목만 반영합니다.
+
+<a href="https://foodie-repository.github.io/foodie-knowledge-system/guide.html"><img src="./assets/knowledge-preview.gif" alt="여러 도구에 흩어진 기록을 프로젝트 원본과 연결하고 사람이 규칙 변경을 검토하는 과정. 누르면 한국어 해설 본편이 열립니다." width="100%" /></a>
+
+18초 미리보기입니다. 그림을 누르면 한국어 해설을 담은 6분 33초 본편을 볼 수 있습니다.
+
+[포트폴리오 사례](https://foodie-repository.github.io/work/knowledge-system/) · [아키텍처 해설](https://foodie-repository.github.io/foodie-knowledge-system/architecture.html) · [단계별 시각화](https://foodie-repository.github.io/foodie-knowledge-system/interactive.html) · [강의 슬라이드](https://foodie-repository.github.io/foodie-knowledge-system/slides.html) · [교육 자료 저장소](https://github.com/foodie-repository/foodie-knowledge-system)
+
+### 3. 데이터에서 판단과 콘텐츠까지 연결한 부동산 분석 시스템
 
 - **프로젝트명:** `APT-Price-Pattern`
 - **목적:** 흩어진 부동산 데이터를 같은 기준으로 반복 분석해 지역 변화의 이유를 추적하고 판단 근거를 만듭니다.
@@ -99,7 +113,7 @@
 - **역할:** 데이터 수집·계보, 분석 기준, 모델링, 검증 구조와 실행 하네스 설계
 - **확장:** 지역과 기준월을 바꾸어 전국 시군구의 분석 대시보드를 같은 구조로 자동 생성할 수 있도록 설계
 
-### 3. AI 교육 콘텐츠와 도서 집필
+### 4. AI 교육 콘텐츠와 도서 집필
 
 #### 『바이브 코딩 개발 핸드북』
 
@@ -173,7 +187,7 @@ https://github.com/user-attachments/assets/b181e7bd-d273-4cd6-b6b0-26b564d1008c
 - **역할:** 책 기획·집필, 독자 경험, 실습 코드와 대시보드 설계. AI는 자료 탐색·코드 초안·오류 원인 탐색을 돕고, 독자의 학습 순서·분석 기준·실행 검증·공개 범위는 직접 결정했습니다.
 - **링크:** [책 미리보기 — 좌우로 넘겨 읽기](https://foodie-repository.github.io/real-estate-investment-analysis-with-claude-code/) · [독자용 코드 저장소](https://github.com/foodie-repository/real-estate-investment-analysis-with-claude-code)
 
-### 4. 웹 모션 가이드: 원하는 움직임을 AI에 요청하는 법
+### 5. 웹 모션 가이드: 원하는 움직임을 AI에 요청하는 법
 
 **[웹 모션 가이드 체험하기 →](https://foodie-repository.github.io/web-keyword-graphic/)** · [사용 안내와 공개 저장소](https://github.com/foodie-repository/web-keyword-graphic)
 
@@ -213,6 +227,7 @@ https://github.com/user-attachments/assets/ea8c96a8-83c8-4516-b25c-3fcb3171313d
 | 프로젝트 | 무엇을 해결하나요? |
 |---|---|
 | **[data-insight-kit](https://github.com/foodie-repository/data-insight-kit)** | 표 데이터를 받아 분석 보고서와 데이터 주입형 대시보드까지 만드는 체크포인트 기반 분석 키트입니다. |
+| **[foodie-knowledge-system](https://github.com/foodie-repository/foodie-knowledge-system)** | 직접 구축한 개인 지식 베이스의 설계와 운영 원리를 모션그래픽, 흐름도, 강의 자료로 설명합니다. |
 | **[dashboard-blueprint](https://github.com/foodie-repository/dashboard-blueprint)** | 대시보드 화면·URL·HTML을 재사용 가능한 디자인 시스템으로 전환하고, 새 데이터에 맞는 구성 추천·구현·검증을 연결하는 도구입니다. |
 | **[web-keyword-graphic](https://github.com/foodie-repository/web-keyword-graphic)** | 움직이는 예시를 보고 원하는 웹 효과를 고른 뒤, AI 코딩 도구에 전달할 요청문을 복사하는 한국어 가이드입니다. |
 | **[Nonparametric-Analysis](https://github.com/foodie-repository/Nonparametric-Analysis)** | 17종 비모수 통계 분석을 실행하고, 결과 해석과 시각화까지 연결하는 실무 가이드입니다. |
@@ -227,6 +242,8 @@ https://github.com/user-attachments/assets/ea8c96a8-83c8-4516-b25c-3fcb3171313d
 ```
 
 문제를 이해하고 판단에 필요한 결과를 만듭니다. 결과는 다시 쓸 수 있는 구조로 정리해 전달합니다.
+
+새 도구로 일을 이어 갈 때는 [개인 지식 베이스](https://foodie-repository.github.io/foodie-knowledge-system/)에서 기준 문서와 이전 결정의 근거를 먼저 찾습니다. 과거에 한 번 허용한 예외가 지금도 유효한지 확인합니다.
 
 ### 분석 작업의 세부 흐름
 
